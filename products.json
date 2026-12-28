@@ -5163,7 +5163,7 @@
     ],
     "optionPrices": {},
     "sale": false,
-    "soldOut": false,
+    "soldOut": true,
     "soldOutOptions": [
       "아이스 블라스트 (무향 아이스) (10병)",
       "사하라 (무향 담배) (10병)"
