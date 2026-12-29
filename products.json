@@ -9238,7 +9238,7 @@
     ],
     "optionPrices": {},
     "sale": false,
-    "soldOut": false,
+    "soldOut": true,
     "soldOutOptions": []
   },
   {
